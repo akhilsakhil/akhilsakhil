@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**akhilsakhil/akhilsakhil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Akhil 👋
 
-Here are some ideas to get you started:
+### Artificial Intelligence & Machine Learning Student | Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 B.E. in Artificial Intelligence & Machine Learning
+
+💻 Interested in Machine Learning, Deep Learning and Python Development.
+
+🌱 Currently learning:
+- Python
+- C++
+- java
+- Machine Learning
+- Deep Learning
+- SQL
+- Data Structures and Algorithms
+
+🚀 Featured Projects:
+- Heart Disease Prediction using Machine Learning
+- Dynamic Thread Identification Network in Email
+
+🛠️ Technologies:
+Python | C++ | SQL | Scikit-learn | Pandas | NumPy | Git | GitHub
+
+🎯 Goal: Build practical AI solutions and contribute to real-world projects.
+
+📫 Connect with me:
+- LinkedIn: www.linkedin.com/in/akhil-s-244b43313
+- Email: akhilsakhilshear@gmail.com
